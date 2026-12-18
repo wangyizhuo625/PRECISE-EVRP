@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or the reported results, please cite the repository."
+title: "PRECISE-EVRP: energy-aware ALNS for the electric vehicle routing problem with time windows"
+authors:
+  - family-names: "Wang"
+    given-names: "Yizhuo"
+    affiliation: "Henan Agricultural University"
+version: "3.0.0"
+date-released: "2026-12-18"
+repository-code: "https://github.com/wangyizhuo625/PRECISE-EVRP"
+license: "MIT"
+keywords:
+  - electric vehicle routing
+  - EVRPTW
+  - adaptive large neighbourhood search
+  - partial recharge
+  - reproducible research
