@@ -1,0 +1,223 @@
+{
+  "name": "r209C15",
+  "tag": "15C",
+  "nodes": [
+    {
+      "id": "D0",
+      "type": "d",
+      "x": 35.0,
+      "y": 35.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 1000.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S0",
+      "type": "f",
+      "x": 35.0,
+      "y": 35.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 1000.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S1",
+      "type": "f",
+      "x": 64.0,
+      "y": 37.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 1000.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S3",
+      "type": "f",
+      "x": 48.0,
+      "y": 60.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 1000.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S7",
+      "type": "f",
+      "x": 20.0,
+      "y": 61.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 1000.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S13",
+      "type": "f",
+      "x": 21.0,
+      "y": 22.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 1000.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "C47",
+      "type": "c",
+      "x": 8.0,
+      "y": 56.0,
+      "demand": 27.0,
+      "ready_time": 371.0,
+      "due_date": 819.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C87",
+      "type": "c",
+      "x": 28.0,
+      "y": 18.0,
+      "demand": 26.0,
+      "ready_time": 535.0,
+      "due_date": 563.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C9",
+      "type": "c",
+      "x": 55.0,
+      "y": 60.0,
+      "demand": 16.0,
+      "ready_time": 395.0,
+      "due_date": 835.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C88",
+      "type": "c",
+      "x": 26.0,
+      "y": 52.0,
+      "demand": 9.0,
+      "ready_time": 165.0,
+      "due_date": 617.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C46",
+      "type": "c",
+      "x": 2.0,
+      "y": 48.0,
+      "demand": 1.0,
+      "ready_time": 46.0,
+      "due_date": 460.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C27",
+      "type": "c",
+      "x": 35.0,
+      "y": 40.0,
+      "demand": 16.0,
+      "ready_time": 97.0,
+      "due_date": 679.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C10",
+      "type": "c",
+      "x": 30.0,
+      "y": 60.0,
+      "demand": 16.0,
+      "ready_time": 489.0,
+      "due_date": 787.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C70",
+      "type": "c",
+      "x": 37.0,
+      "y": 56.0,
+      "demand": 5.0,
+      "ready_time": 22.0,
+      "due_date": 286.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C30",
+      "type": "c",
+      "x": 40.0,
+      "y": 60.0,
+      "demand": 21.0,
+      "ready_time": 422.0,
+      "due_date": 726.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C5",
+      "type": "c",
+      "x": 15.0,
+      "y": 30.0,
+      "demand": 26.0,
+      "ready_time": 21.0,
+      "due_date": 535.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C22",
+      "type": "c",
+      "x": 45.0,
+      "y": 10.0,
+      "demand": 18.0,
+      "ready_time": 607.0,
+      "due_date": 963.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C79",
+      "type": "c",
+      "x": 57.0,
+      "y": 48.0,
+      "demand": 23.0,
+      "ready_time": 26.0,
+      "due_date": 389.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C4",
+      "type": "c",
+      "x": 55.0,
+      "y": 20.0,
+      "demand": 19.0,
+      "ready_time": 701.0,
+      "due_date": 883.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C63",
+      "type": "c",
+      "x": 27.0,
+      "y": 69.0,
+      "demand": 10.0,
+      "ready_time": 360.0,
+      "due_date": 890.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C34",
+      "type": "c",
+      "x": 65.0,
+      "y": 55.0,
+      "demand": 14.0,
+      "ready_time": 116.0,
+      "due_date": 502.0,
+      "service_time": 10.0
+    }
+  ],
+  "vehicle": {
+    "battery_capacity": 60.63,
+    "load_capacity": 1000.0,
+    "consumption_rate": 1.0,
+    "inverse_recharge_rate": 0.49,
+    "velocity": 1.0
+  }
+}

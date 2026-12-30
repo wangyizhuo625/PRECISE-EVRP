@@ -1,0 +1,8 @@
+# Core runtime and development dependencies (Python >= 3.11).
+numpy>=1.26,<2.0
+scipy>=1.13
+pytest>=8.0
+ruff>=0.5
+
+# Optional CUDA acceleration for 2-opt screening (``--device cuda``).
+# torch>=2.6.0

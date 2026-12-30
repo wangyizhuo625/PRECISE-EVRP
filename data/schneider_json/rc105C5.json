@@ -1,0 +1,113 @@
+{
+  "name": "rc105C5",
+  "tag": "5C",
+  "nodes": [
+    {
+      "id": "D0",
+      "type": "d",
+      "x": 40.0,
+      "y": 50.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 240.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S0",
+      "type": "f",
+      "x": 40.0,
+      "y": 50.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 240.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S3",
+      "type": "f",
+      "x": 57.0,
+      "y": 82.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 240.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S9",
+      "type": "f",
+      "x": 14.0,
+      "y": 59.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 240.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S15",
+      "type": "f",
+      "x": 39.0,
+      "y": 26.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 240.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "C11",
+      "type": "c",
+      "x": 8.0,
+      "y": 40.0,
+      "demand": 40.0,
+      "ready_time": 76.0,
+      "due_date": 126.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C22",
+      "type": "c",
+      "x": 40.0,
+      "y": 15.0,
+      "demand": 40.0,
+      "ready_time": 96.0,
+      "due_date": 146.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C55",
+      "type": "c",
+      "x": 30.0,
+      "y": 60.0,
+      "demand": 16.0,
+      "ready_time": 15.0,
+      "due_date": 116.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C82",
+      "type": "c",
+      "x": 27.0,
+      "y": 43.0,
+      "demand": 9.0,
+      "ready_time": 111.0,
+      "due_date": 147.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C36",
+      "type": "c",
+      "x": 65.0,
+      "y": 85.0,
+      "demand": 40.0,
+      "ready_time": 59.0,
+      "due_date": 114.0,
+      "service_time": 10.0
+    }
+  ],
+  "vehicle": {
+    "battery_capacity": 77.75,
+    "load_capacity": 200.0,
+    "consumption_rate": 1.0,
+    "inverse_recharge_rate": 0.39,
+    "velocity": 1.0
+  }
+}

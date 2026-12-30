@@ -1,0 +1,750 @@
+{
+ "source": "Schneider, Stenger & Goeke (2014), Transportation Science 48(4):500-520. Table 4 (large: BKS m and Lbest) and Table 3 (small: CPLEX m and Lbest).",
+ "note": "Baseline values copied from the published paper; vns_ts_* are the paper's VNS/TS reference values in the same tables.",
+ "large": {
+  "c101_21": {
+   "vehicles": 12,
+   "distance": 1053.83
+  },
+  "c102_21": {
+   "vehicles": 11,
+   "distance": 1056.47
+  },
+  "c103_21": {
+   "vehicles": 10,
+   "distance": 1041.55
+  },
+  "c104_21": {
+   "vehicles": 10,
+   "distance": 979.51
+  },
+  "c105_21": {
+   "vehicles": 11,
+   "distance": 1075.37
+  },
+  "c106_21": {
+   "vehicles": 11,
+   "distance": 1057.87
+  },
+  "c107_21": {
+   "vehicles": 11,
+   "distance": 1031.56
+  },
+  "c108_21": {
+   "vehicles": 10,
+   "distance": 1100.32
+  },
+  "c109_21": {
+   "vehicles": 10,
+   "distance": 1036.64
+  },
+  "c201_21": {
+   "vehicles": 4,
+   "distance": 645.16
+  },
+  "c202_21": {
+   "vehicles": 4,
+   "distance": 645.16
+  },
+  "c203_21": {
+   "vehicles": 4,
+   "distance": 644.98
+  },
+  "c204_21": {
+   "vehicles": 4,
+   "distance": 636.43
+  },
+  "c205_21": {
+   "vehicles": 4,
+   "distance": 641.13
+  },
+  "c206_21": {
+   "vehicles": 4,
+   "distance": 638.17
+  },
+  "c207_21": {
+   "vehicles": 4,
+   "distance": 638.17
+  },
+  "c208_21": {
+   "vehicles": 4,
+   "distance": 638.17
+  },
+  "r101_21": {
+   "vehicles": 18,
+   "distance": 1670.8
+  },
+  "r102_21": {
+   "vehicles": 16,
+   "distance": 1495.31
+  },
+  "r103_21": {
+   "vehicles": 13,
+   "distance": 1299.17
+  },
+  "r104_21": {
+   "vehicles": 11,
+   "distance": 1088.43
+  },
+  "r105_21": {
+   "vehicles": 14,
+   "distance": 1461.25
+  },
+  "r106_21": {
+   "vehicles": 13,
+   "distance": 1344.66
+  },
+  "r107_21": {
+   "vehicles": 12,
+   "distance": 1154.52
+  },
+  "r108_21": {
+   "vehicles": 11,
+   "distance": 1050.04
+  },
+  "r109_21": {
+   "vehicles": 12,
+   "distance": 1294.05
+  },
+  "r110_21": {
+   "vehicles": 11,
+   "distance": 1126.74
+  },
+  "r111_21": {
+   "vehicles": 12,
+   "distance": 1106.19
+  },
+  "r112_21": {
+   "vehicles": 11,
+   "distance": 1026.52
+  },
+  "r201_21": {
+   "vehicles": 3,
+   "distance": 1264.82
+  },
+  "r202_21": {
+   "vehicles": 3,
+   "distance": 1052.32
+  },
+  "r203_21": {
+   "vehicles": 3,
+   "distance": 895.91
+  },
+  "r204_21": {
+   "vehicles": 2,
+   "distance": 790.57
+  },
+  "r205_21": {
+   "vehicles": 3,
+   "distance": 988.67
+  },
+  "r206_21": {
+   "vehicles": 3,
+   "distance": 925.2
+  },
+  "r207_21": {
+   "vehicles": 2,
+   "distance": 848.53
+  },
+  "r208_21": {
+   "vehicles": 2,
+   "distance": 736.6
+  },
+  "r209_21": {
+   "vehicles": 3,
+   "distance": 872.36
+  },
+  "r210_21": {
+   "vehicles": 3,
+   "distance": 847.06
+  },
+  "r211_21": {
+   "vehicles": 2,
+   "distance": 847.45
+  },
+  "rc101_21": {
+   "vehicles": 16,
+   "distance": 1731.07
+  },
+  "rc102_21": {
+   "vehicles": 15,
+   "distance": 1554.61
+  },
+  "rc103_21": {
+   "vehicles": 13,
+   "distance": 1351.15
+  },
+  "rc104_21": {
+   "vehicles": 11,
+   "distance": 1238.56
+  },
+  "rc105_21": {
+   "vehicles": 14,
+   "distance": 1475.31
+  },
+  "rc106_21": {
+   "vehicles": 13,
+   "distance": 1437.96
+  },
+  "rc107_21": {
+   "vehicles": 12,
+   "distance": 1279.08
+  },
+  "rc108_21": {
+   "vehicles": 11,
+   "distance": 1209.61
+  },
+  "rc201_21": {
+   "vehicles": 4,
+   "distance": 1444.94
+  },
+  "rc202_21": {
+   "vehicles": 3,
+   "distance": 1418.79
+  },
+  "rc203_21": {
+   "vehicles": 3,
+   "distance": 1073.98
+  },
+  "rc204_21": {
+   "vehicles": 3,
+   "distance": 885.35
+  },
+  "rc205_21": {
+   "vehicles": 3,
+   "distance": 1330.53
+  },
+  "rc206_21": {
+   "vehicles": 3,
+   "distance": 1190.75
+  },
+  "rc207_21": {
+   "vehicles": 3,
+   "distance": 1004.38
+  },
+  "rc208_21": {
+   "vehicles": 3,
+   "distance": 837.82
+  }
+ },
+ "small": {
+  "c101C5": {
+   "vehicles": 2,
+   "distance": 257.75
+  },
+  "c103C5": {
+   "vehicles": 1,
+   "distance": 176.05
+  },
+  "c206C5": {
+   "vehicles": 1,
+   "distance": 242.56
+  },
+  "c208C5": {
+   "vehicles": 1,
+   "distance": 158.48
+  },
+  "r104C5": {
+   "vehicles": 2,
+   "distance": 136.69
+  },
+  "r105C5": {
+   "vehicles": 2,
+   "distance": 156.08
+  },
+  "r202C5": {
+   "vehicles": 1,
+   "distance": 128.78
+  },
+  "r203C5": {
+   "vehicles": 1,
+   "distance": 179.06
+  },
+  "rc105C5": {
+   "vehicles": 2,
+   "distance": 241.3
+  },
+  "rc108C5": {
+   "vehicles": 1,
+   "distance": 253.93
+  },
+  "rc204C5": {
+   "vehicles": 1,
+   "distance": 176.39
+  },
+  "rc208C5": {
+   "vehicles": 1,
+   "distance": 167.98
+  },
+  "c101C10": {
+   "vehicles": 3,
+   "distance": 393.76
+  },
+  "c104C10": {
+   "vehicles": 2,
+   "distance": 273.93
+  },
+  "c202C10": {
+   "vehicles": 1,
+   "distance": 304.06
+  },
+  "c205C10": {
+   "vehicles": 2,
+   "distance": 228.28
+  },
+  "r102C10": {
+   "vehicles": 3,
+   "distance": 249.19
+  },
+  "r103C10": {
+   "vehicles": 2,
+   "distance": 207.05
+  },
+  "r201C10": {
+   "vehicles": 1,
+   "distance": 241.51
+  },
+  "r203C10": {
+   "vehicles": 1,
+   "distance": 218.21
+  },
+  "rc102C10": {
+   "vehicles": 4,
+   "distance": 423.51
+  },
+  "rc108C10": {
+   "vehicles": 3,
+   "distance": 345.93
+  },
+  "rc201C10": {
+   "vehicles": 1,
+   "distance": 412.86
+  },
+  "rc205C10": {
+   "vehicles": 2,
+   "distance": 325.98
+  },
+  "c103C15": {
+   "vehicles": 3,
+   "distance": 384.29
+  },
+  "c106C15": {
+   "vehicles": 3,
+   "distance": 275.13
+  },
+  "c202C15": {
+   "vehicles": 2,
+   "distance": 383.62
+  },
+  "c208C15": {
+   "vehicles": 2,
+   "distance": 300.55
+  },
+  "r102C15": {
+   "vehicles": 5,
+   "distance": 413.93
+  },
+  "r105C15": {
+   "vehicles": 4,
+   "distance": 336.15
+  },
+  "r202C15": {
+   "vehicles": 2,
+   "distance": 358.0
+  },
+  "r209C15": {
+   "vehicles": 1,
+   "distance": 313.24
+  },
+  "rc103C15": {
+   "vehicles": 4,
+   "distance": 397.67
+  },
+  "rc108C15": {
+   "vehicles": 3,
+   "distance": 370.25
+  },
+  "rc202C15": {
+   "vehicles": 2,
+   "distance": 394.39
+  },
+  "rc204C15": {
+   "vehicles": 1,
+   "distance": 407.45
+  }
+ },
+ "reference_vns_ts": {
+  "large": {
+   "c101_21": {
+    "vehicles": 12,
+    "distance": 1053.83
+   },
+   "c102_21": {
+    "vehicles": 11,
+    "distance": 1057.16
+   },
+   "c103_21": {
+    "vehicles": 10,
+    "distance": 1041.55
+   },
+   "c104_21": {
+    "vehicles": 10,
+    "distance": 980.82
+   },
+   "c105_21": {
+    "vehicles": 11,
+    "distance": 1075.37
+   },
+   "c106_21": {
+    "vehicles": 11,
+    "distance": 1057.87
+   },
+   "c107_21": {
+    "vehicles": 11,
+    "distance": 1031.56
+   },
+   "c108_21": {
+    "vehicles": 10,
+    "distance": 1100.32
+   },
+   "c109_21": {
+    "vehicles": 10,
+    "distance": 1051.84
+   },
+   "c201_21": {
+    "vehicles": 4,
+    "distance": 645.16
+   },
+   "c202_21": {
+    "vehicles": 4,
+    "distance": 645.16
+   },
+   "c203_21": {
+    "vehicles": 4,
+    "distance": 644.98
+   },
+   "c204_21": {
+    "vehicles": 4,
+    "distance": 636.43
+   },
+   "c205_21": {
+    "vehicles": 4,
+    "distance": 641.13
+   },
+   "c206_21": {
+    "vehicles": 4,
+    "distance": 638.17
+   },
+   "c207_21": {
+    "vehicles": 4,
+    "distance": 638.17
+   },
+   "c208_21": {
+    "vehicles": 4,
+    "distance": 638.17
+   },
+   "r101_21": {
+    "vehicles": 18,
+    "distance": 1672.55
+   },
+   "r102_21": {
+    "vehicles": 16,
+    "distance": 1535.81
+   },
+   "r103_21": {
+    "vehicles": 13,
+    "distance": 1299.64
+   },
+   "r104_21": {
+    "vehicles": 11,
+    "distance": 1088.43
+   },
+   "r105_21": {
+    "vehicles": 14,
+    "distance": 1473.59
+   },
+   "r106_21": {
+    "vehicles": 13,
+    "distance": 1344.66
+   },
+   "r107_21": {
+    "vehicles": 12,
+    "distance": 1154.52
+   },
+   "r108_21": {
+    "vehicles": 11,
+    "distance": 1065.89
+   },
+   "r109_21": {
+    "vehicles": 12,
+    "distance": 1294.05
+   },
+   "r110_21": {
+    "vehicles": 11,
+    "distance": 1143.52
+   },
+   "r111_21": {
+    "vehicles": 12,
+    "distance": 1124.06
+   },
+   "r112_21": {
+    "vehicles": 11,
+    "distance": 1026.52
+   },
+   "r201_21": {
+    "vehicles": 3,
+    "distance": 1264.82
+   },
+   "r202_21": {
+    "vehicles": 3,
+    "distance": 1052.32
+   },
+   "r203_21": {
+    "vehicles": 3,
+    "distance": 912.86
+   },
+   "r204_21": {
+    "vehicles": 2,
+    "distance": 790.57
+   },
+   "r205_21": {
+    "vehicles": 3,
+    "distance": 988.67
+   },
+   "r206_21": {
+    "vehicles": 3,
+    "distance": 925.2
+   },
+   "r207_21": {
+    "vehicles": 2,
+    "distance": 852.73
+   },
+   "r208_21": {
+    "vehicles": 2,
+    "distance": 736.6
+   },
+   "r209_21": {
+    "vehicles": 3,
+    "distance": 872.36
+   },
+   "r210_21": {
+    "vehicles": 3,
+    "distance": 847.06
+   },
+   "r211_21": {
+    "vehicles": 2,
+    "distance": 866.21
+   },
+   "rc101_21": {
+    "vehicles": 16,
+    "distance": 1731.07
+   },
+   "rc102_21": {
+    "vehicles": 15,
+    "distance": 1554.61
+   },
+   "rc103_21": {
+    "vehicles": 13,
+    "distance": 1353.55
+   },
+   "rc104_21": {
+    "vehicles": 11,
+    "distance": 1249.23
+   },
+   "rc105_21": {
+    "vehicles": 14,
+    "distance": 1483.38
+   },
+   "rc106_21": {
+    "vehicles": 13,
+    "distance": 1440.19
+   },
+   "rc107_21": {
+    "vehicles": 12,
+    "distance": 1275.89
+   },
+   "rc108_21": {
+    "vehicles": 11,
+    "distance": 1238.81
+   },
+   "rc201_21": {
+    "vehicles": 4,
+    "distance": 1447.2
+   },
+   "rc202_21": {
+    "vehicles": 3,
+    "distance": 1412.91
+   },
+   "rc203_21": {
+    "vehicles": 3,
+    "distance": 1078.28
+   },
+   "rc204_21": {
+    "vehicles": 3,
+    "distance": 889.22
+   },
+   "rc205_21": {
+    "vehicles": 3,
+    "distance": 1321.75
+   },
+   "rc206_21": {
+    "vehicles": 3,
+    "distance": 1191.13
+   },
+   "rc207_21": {
+    "vehicles": 3,
+    "distance": 995.52
+   },
+   "rc208_21": {
+    "vehicles": 3,
+    "distance": 838.03
+   }
+  },
+  "small": {
+   "c101C5": {
+    "vehicles": 2,
+    "distance": 257.75
+   },
+   "c103C5": {
+    "vehicles": 1,
+    "distance": 176.05
+   },
+   "c206C5": {
+    "vehicles": 1,
+    "distance": 242.55
+   },
+   "c208C5": {
+    "vehicles": 1,
+    "distance": 158.48
+   },
+   "r104C5": {
+    "vehicles": 2,
+    "distance": 136.69
+   },
+   "r105C5": {
+    "vehicles": 2,
+    "distance": 156.08
+   },
+   "r202C5": {
+    "vehicles": 1,
+    "distance": 128.78
+   },
+   "r203C5": {
+    "vehicles": 1,
+    "distance": 179.06
+   },
+   "rc105C5": {
+    "vehicles": 2,
+    "distance": 241.3
+   },
+   "rc108C5": {
+    "vehicles": 2,
+    "distance": 253.93
+   },
+   "rc204C5": {
+    "vehicles": 1,
+    "distance": 176.39
+   },
+   "rc208C5": {
+    "vehicles": 1,
+    "distance": 167.98
+   },
+   "c101C10": {
+    "vehicles": 3,
+    "distance": 393.76
+   },
+   "c104C10": {
+    "vehicles": 2,
+    "distance": 273.93
+   },
+   "c202C10": {
+    "vehicles": 1,
+    "distance": 304.06
+   },
+   "c205C10": {
+    "vehicles": 2,
+    "distance": 228.28
+   },
+   "r102C10": {
+    "vehicles": 3,
+    "distance": 249.19
+   },
+   "r103C10": {
+    "vehicles": 2,
+    "distance": 207.05
+   },
+   "r201C10": {
+    "vehicles": 1,
+    "distance": 241.51
+   },
+   "r203C10": {
+    "vehicles": 1,
+    "distance": 218.21
+   },
+   "rc102C10": {
+    "vehicles": 4,
+    "distance": 423.51
+   },
+   "rc108C10": {
+    "vehicles": 3,
+    "distance": 345.93
+   },
+   "rc201C10": {
+    "vehicles": 1,
+    "distance": 412.86
+   },
+   "rc205C10": {
+    "vehicles": 2,
+    "distance": 325.98
+   },
+   "c103C15": {
+    "vehicles": 3,
+    "distance": 384.29
+   },
+   "c106C15": {
+    "vehicles": 3,
+    "distance": 275.13
+   },
+   "c202C15": {
+    "vehicles": 2,
+    "distance": 383.61
+   },
+   "c208C15": {
+    "vehicles": 2,
+    "distance": 300.55
+   },
+   "r102C15": {
+    "vehicles": 5,
+    "distance": 413.93
+   },
+   "r105C15": {
+    "vehicles": 4,
+    "distance": 336.15
+   },
+   "r202C15": {
+    "vehicles": 2,
+    "distance": 358.0
+   },
+   "r209C15": {
+    "vehicles": 1,
+    "distance": 313.24
+   },
+   "rc103C15": {
+    "vehicles": 4,
+    "distance": 397.67
+   },
+   "rc108C15": {
+    "vehicles": 3,
+    "distance": 370.25
+   },
+   "rc202C15": {
+    "vehicles": 2,
+    "distance": 394.39
+   },
+   "rc204C15": {
+    "vehicles": 1,
+    "distance": 384.86
+   }
+  }
+ }
+}

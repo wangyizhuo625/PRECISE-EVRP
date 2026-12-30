@@ -1,0 +1,103 @@
+{
+  "name": "rc208C5",
+  "tag": "5C",
+  "nodes": [
+    {
+      "id": "D0",
+      "type": "d",
+      "x": 40.0,
+      "y": 50.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 960.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S0",
+      "type": "f",
+      "x": 40.0,
+      "y": 50.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 960.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S3",
+      "type": "f",
+      "x": 57.0,
+      "y": 82.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 960.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S19",
+      "type": "f",
+      "x": 77.0,
+      "y": 30.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 960.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "C66",
+      "type": "c",
+      "x": 41.0,
+      "y": 37.0,
+      "demand": 16.0,
+      "ready_time": 383.0,
+      "due_date": 905.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C37",
+      "type": "c",
+      "x": 65.0,
+      "y": 82.0,
+      "demand": 10.0,
+      "ready_time": 59.0,
+      "due_date": 632.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C96",
+      "type": "c",
+      "x": 55.0,
+      "y": 54.0,
+      "demand": 26.0,
+      "ready_time": 142.0,
+      "due_date": 532.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C41",
+      "type": "c",
+      "x": 58.0,
+      "y": 75.0,
+      "demand": 20.0,
+      "ready_time": 73.0,
+      "due_date": 561.0,
+      "service_time": 10.0
+    },
+    {
+      "id": "C32",
+      "type": "c",
+      "x": 87.0,
+      "y": 30.0,
+      "demand": 10.0,
+      "ready_time": 69.0,
+      "due_date": 539.0,
+      "service_time": 10.0
+    }
+  ],
+  "vehicle": {
+    "battery_capacity": 77.75,
+    "load_capacity": 1000.0,
+    "consumption_rate": 1.0,
+    "inverse_recharge_rate": 0.39,
+    "velocity": 1.0
+  }
+}

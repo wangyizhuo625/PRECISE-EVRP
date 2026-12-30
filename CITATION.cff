@@ -1,17 +1,24 @@
 cff-version: 1.2.0
 message: "If you use this code or the reported results, please cite the repository."
 title: "PRECISE-EVRP: energy-aware ALNS for the electric vehicle routing problem with time windows"
+abstract: >-
+  Reference implementation and benchmark harness for an energy-aware adaptive
+  large neighbourhood search (ALNS) solver for the electric vehicle routing
+  problem with time windows under the full-recharging model of Schneider,
+  Stenger & Goeke (2014). The repository contains the 92 Schneider instances,
+  the best-known-solution table published in the paper, an independent route
+  verifier, and the benchmark runner used to produce the reported results.
 authors:
   - family-names: "Wang"
     given-names: "Yizhuo"
     affiliation: "Henan Agricultural University"
-version: "3.0.0"
-date-released: "2026-12-18"
+version: "4.0.0"
+date-released: "2026-12-30"
 repository-code: "https://github.com/wangyizhuo625/PRECISE-EVRP"
 license: "MIT"
 keywords:
   - electric vehicle routing
   - EVRPTW
   - adaptive large neighbourhood search
-  - partial recharge
+  - full recharge
   - reproducible research

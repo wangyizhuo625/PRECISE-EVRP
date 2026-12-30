@@ -1,0 +1,113 @@
+{
+  "name": "c206C5",
+  "tag": "5C",
+  "nodes": [
+    {
+      "id": "D0",
+      "type": "d",
+      "x": 40.0,
+      "y": 50.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 3390.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S0",
+      "type": "f",
+      "x": 40.0,
+      "y": 50.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 3390.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S11",
+      "type": "f",
+      "x": 10.0,
+      "y": 28.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 3390.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S15",
+      "type": "f",
+      "x": 39.0,
+      "y": 26.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 3390.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "S17",
+      "type": "f",
+      "x": 61.0,
+      "y": 14.0,
+      "demand": 0.0,
+      "ready_time": 0.0,
+      "due_date": 3390.0,
+      "service_time": 0.0
+    },
+    {
+      "id": "C35",
+      "type": "c",
+      "x": 5.0,
+      "y": 35.0,
+      "demand": 10.0,
+      "ready_time": 1954.0,
+      "due_date": 2536.0,
+      "service_time": 90.0
+    },
+    {
+      "id": "C53",
+      "type": "c",
+      "x": 44.0,
+      "y": 5.0,
+      "demand": 20.0,
+      "ready_time": 1442.0,
+      "due_date": 2060.0,
+      "service_time": 90.0
+    },
+    {
+      "id": "C44",
+      "type": "c",
+      "x": 32.0,
+      "y": 20.0,
+      "demand": 10.0,
+      "ready_time": 693.0,
+      "due_date": 1215.0,
+      "service_time": 90.0
+    },
+    {
+      "id": "C77",
+      "type": "c",
+      "x": 72.0,
+      "y": 45.0,
+      "demand": 10.0,
+      "ready_time": 1419.0,
+      "due_date": 1969.0,
+      "service_time": 90.0
+    },
+    {
+      "id": "C75",
+      "type": "c",
+      "x": 45.0,
+      "y": 65.0,
+      "demand": 20.0,
+      "ready_time": 948.0,
+      "due_date": 1570.0,
+      "service_time": 90.0
+    }
+  ],
+  "vehicle": {
+    "battery_capacity": 77.75,
+    "load_capacity": 700.0,
+    "consumption_rate": 1.0,
+    "inverse_recharge_rate": 3.47,
+    "velocity": 1.0
+  }
+}
